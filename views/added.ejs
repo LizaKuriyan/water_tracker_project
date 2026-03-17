@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ✅ Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <title>Already Added</title>
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: Arial, sans-serif;
+    }
+
+    .card-box {
+      max-width: 380px;
+      margin: auto;
+      margin-top: 200px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      background: white;
+      text-align: center;
+    }
+
+    h2 {
+      color: #0077be;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    .btn-custom {
+      background-color: #0077be;
+      color: white;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background-color: #005f8a;
+    }
+
+    /* ✅ SAME NAVBAR STYLE */
+    .navbar {
+      background-color: #0077be;
+      height: 80px;
+    }
+
+    .navbar-brand {
+      font-size: xx-large;
+      color: white;
+      font-style: italic;
+      font-family: 'Times New Roman', Times, serif;
+    }
+
+    .navbar-brand:hover {
+      color: white !important;
+    }
+
+    .nav-link {
+      color: white;
+    }
+
+    .logout {
+      background-color: #005d93;
+      color: white;
+      height: 35px;
+      width: 70px;
+    }
+
+    .logout:hover {
+      background-color: #001f2e;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ NAVBAR (MATCHED) -->
+  <nav class="navbar navbar-expand-lg navbar-light shadow-sm fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">AquaTrack</a>
+
+      <div class="d-flex gap-3">
+        <a class="nav-link" href="/dashboard">Add Intake</a>
+        <a class="nav-link" href="/list">My List</a>
+        <a class="nav-link" href="/difference">Check Difference</a>
+        <a class="logout btn btn-sm" href="/logout">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ CARD -->
+  <div class="card-box">
+    <h2>Already Added!</h2>
+    <p>You have already logged your water intake for today.</p>
+
+    <a href="/dashboard" class="btn btn-custom">
+      Back to Dashboard
+    </a>
+  </div>
+
+</body>
+</html>
